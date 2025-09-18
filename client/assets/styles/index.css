@@ -1,0 +1,167 @@
+/*scrollbar*/
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #f4a261 #ffe9d6;
+}
+
+/* Базові стилі сторінки */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff8f0;
+  color: #3d2c2e;
+  margin: 0;
+  padding: 2rem;
+  line-height: 1.6;
+  width: 60%;
+  margin: 0 auto;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+}
+
+/* Світла тема */
+body.light-theme {
+  background: #fff8f0;
+  color: #4a3f35;
+}
+
+body.light-theme .container {
+  background: #ffe9d6;
+}
+
+body.light-theme .task-item {
+  background: #fff3e4;
+}
+
+/* Темна тема */
+body.dark-theme {
+  background: #2e2b28;
+}
+
+body.dark-theme .container {
+  background: #3c3732;
+}
+
+body.dark-theme .task-item {
+  background: #4a433d;
+}
+
+/* Заголовки */
+h1,
+h2 {
+  color: #8b4b3e;
+  margin-bottom: 1rem;
+}
+
+/* Список дій */
+#actions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  overflow-y: scroll;
+  padding-right: 1rem;
+  max-height: 50vh;
+}
+
+.action-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffe6cc;
+  border: 1px solid #f5c6a5;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.action-item:hover {
+  background-color: #ffd9b3;
+}
+
+/* Для світлої теми */
+.action-item.completed {
+  background-color: #d4edda;
+  border-color: #a3d9a5;
+  color: #3c763d;
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+/* Для темної теми */
+body.dark-theme .action-item.completed {
+  background-color: #375a3c;
+  border-color: #2c4b31;
+  color: #a8e6a2;
+}
+
+/* Текст дії */
+.action-title {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Кнопка ✖ */
+.delete-action {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #c44536;
+  transition: transform 0.15s ease, color 0.2s ease;
+}
+
+.delete-action:hover {
+  color: #a83228;
+  transform: scale(1.2);
+}
+
+/* Форма */
+#add-action-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#add-action-form label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #8b4b3e;
+  margin-right: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+#add-action-form input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #f5c6a5;
+  border-radius: 0.4rem;
+  font-size: 1rem;
+  background-color: #fff2e6;
+  color: #3d2c2e;
+}
+
+#add-action-form input:focus {
+  outline: none;
+  border-color: #e49b6a;
+  box-shadow: 0 0 4px rgba(228, 155, 106, 0.6);
+}
+
+/* Кнопка Додати */
+button {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 0.4rem;
+  background-color: #e49b6a;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#add-action-form button:hover {
+  background-color: #d17f4b;
+}

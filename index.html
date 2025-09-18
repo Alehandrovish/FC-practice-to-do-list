@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="./client/assets/styles/index.css" />
+    <script src="./client/src/client.js" defer></script>
+    <title>Мої заплановані дії</title>
+  </head>
+  <body>
+    <main>
+      <button class="theme-toggle">☀️</button>
+      <h1>Мої заплановані дії</h1>
+
+      <section>
+        <h2 id="actions-heading">Список дій</h2>
+        <ul id="actions-list" aria-live="polite"></ul>
+      </section>
+
+      <section>
+        <h2 id="add-action-heading">Додати нову дію</h2>
+        <form id="add-action-form">
+          <label for="action-input" class="visually-hidden">Назва дії</label>
+          <input
+            id="action-input"
+            name="action"
+            type="text"
+            placeholder="Введіть назву дії"
+            required
+            aria-required="true"
+          />
+          <button id="addBtn">Додати</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
